@@ -18,3 +18,12 @@ Thumbs.db
 
 # Data files
 data/raw/
+
+# Paper sources and private notes (kept out of the public repo)
+*.docx
+*_overleaf.zip
+*_Overleaf.zip
+camera_ready_inputs.zip
+CHANGES_AND_TODO.md
+overleaf_project/
+paper/

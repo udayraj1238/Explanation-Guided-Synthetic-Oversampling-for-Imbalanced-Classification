@@ -4,6 +4,8 @@
 This repository contains the complete experimental code, raw benchmark data, statistical testing suites, and supplementary tables for the paper:
 > *Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification* (CICT 2026, Paper ID: 758).
 
+**Preprint:** [arXiv:2612.47659](https://arxiv.org/abs/2612.47659) · DOI [10.48550/arXiv.2612.47659](https://doi.org/10.48550/arXiv.2612.47659)
+
 ## Repository Structure
 - `src/`: Core implementation of AC-SMOTE (`src/methods/ac_smote.py`), baselines, data loaders, evaluation pipelines, and statistical analysis scripts.
 - `results/`: Complete 3,600-row 15-fold cross-validation results (`raw_results.csv`), multi-seed evaluations, ablation sweeps, calibration results, boundary fidelity logs, and statistical test outputs (`statistical_tests.json`).
@@ -37,5 +39,18 @@ If you use this code, please cite:
   author    = {Raj, Uday and Sharma, Monika},
   booktitle = {Proceedings of CICT 2026},
   year      = {2026}
+}
+```
+
+Or cite the arXiv preprint ([arXiv:2612.47659](https://arxiv.org/abs/2612.47659)):
+```bibtex
+@misc{raj2026attribution,
+  title         = {Attribution-Constrained {SMOTE}: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification},
+  author        = {Raj, Uday and Sharma, Monika},
+  year          = {2026},
+  eprint        = {2612.47659},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.47659}
 }
 ```
